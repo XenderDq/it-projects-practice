@@ -28,6 +28,8 @@ internal class Program
                 continue;
             }
 
+
+
             // 1. Базовая скидка от суммы
             decimal baseDiscount = amount switch
             {
