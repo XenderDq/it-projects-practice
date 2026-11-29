@@ -16,3 +16,4 @@ internal class Program
         Console.WriteLine($"Готово  Итоговая сумма: {total:F2} руб.");
     }
 }
+...
